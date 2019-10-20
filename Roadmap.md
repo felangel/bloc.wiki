@@ -1,6 +1,6 @@
 This page provides a high-level roadmap for future improvements to Bloc. See the [issues](https://github.com/felangel/bloc/issues) page for details about other features and bug fixes that are being considered.
 
-To propose additions or changes to the roadmap, please file a [new issue](https://github.com/felangel/bloc/issues).
+To propose additions or changes to the roadmap, please file a [new issue](https://github.com/felangel/bloc/issues/new/choose).
 
 The roadmap is subject to change at any time.
 

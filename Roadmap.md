@@ -11,3 +11,4 @@ The roadmap is subject to change at any time.
 - Improvements to documentation/on-boarding
   - Interactive on-boarding (potential integration with DartPad)
 - Additional Examples/Tutorials (Shopping Cart, Advanced Timer, etc...)
+- Potential `BlocProvider` and `RepositoryProvider` API improvements via Dart Extensions

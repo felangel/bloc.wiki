@@ -6,6 +6,7 @@ The roadmap is subject to change at any time.
 
 # v1.1.0
 - Improvements to [bloc_test](https://pub.dev/packages/bloc_test)
+- Add graphics and visualizations to illustrate core concepts
 - Initial release of bloc developer tools
   - Focus on real-time event/state visualization
 - Improvements to documentation/on-boarding

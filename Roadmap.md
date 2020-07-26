@@ -4,12 +4,20 @@ To propose additions or changes to the roadmap, please file a [new issue](https:
 
 The roadmap is subject to change at any time.
 
-# v1.1.0
-- Improvements to [bloc_test](https://pub.dev/packages/bloc_test)
-- Add graphics and visualizations to illustrate core concepts
-- Initial release of bloc developer tools
-  - Focus on real-time event/state visualization
-- Improvements to documentation/on-boarding
-  - Interactive on-boarding (potential integration with DartPad)
-- Additional Examples/Tutorials (Shopping Cart, Advanced Timer, etc...)
-- Potential `BlocProvider` and `RepositoryProvider` API improvements via Dart Extensions
+- [ ] **Rewrite Tutorials and Example Apps**
+  - Fully Unit and Widget tested
+  - Embracing v6.0.0 changes
+- [ ] **Replay Bloc Package**
+  - Undo/Redo support for cubit/bloc
+- **Extension/Plugin Tooling Improvements**
+  - [ ] Freezed Support
+  - [ ] Hydrated Support
+  - [ ] Replay Support
+  - [ ] Bloc Test Support
+  - [ ] Convert to Bloc (on Cubit)
+- [ ] **Bloc Project Templates**
+  - CLI + VSCode/IntelliJ integration to create scaffolded/tested starter apps with bloc
+- [ ] **Developer Tools**
+  - Like Redux Dev Tools but for bloc/cubit
+- [ ] **Interactive Documentation**
+  - run/edit example code directly in documentation

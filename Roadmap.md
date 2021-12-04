@@ -10,7 +10,7 @@ The roadmap is subject to change at any time.
 - [X] **Replay Bloc Package**
   - Undo/Redo support for cubit/bloc
 - **Extension/Plugin Tooling Improvements**
-  - [C] Freezed Support
+  - [X] Freezed Support
   - [ ] Hydrated Support
   - [ ] Replay Support
   - [ ] Bloc Test Support

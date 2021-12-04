@@ -6,11 +6,11 @@ The roadmap is subject to change at any time.
 
 - [ ] **Rewrite Tutorials and Example Apps**
   - Fully Unit and Widget tested
-  - Embracing v6.0.0 changes
-- [ ] **Replay Bloc Package**
+  - Embracing v8.0.0 changes
+- [X] **Replay Bloc Package**
   - Undo/Redo support for cubit/bloc
 - **Extension/Plugin Tooling Improvements**
-  - [ ] Freezed Support
+  - [C] Freezed Support
   - [ ] Hydrated Support
   - [ ] Replay Support
   - [ ] Bloc Test Support
